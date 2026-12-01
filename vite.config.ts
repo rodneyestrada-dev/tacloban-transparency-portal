@@ -28,7 +28,6 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), 'VITE_');
   const api = (env.VITE_API_BASE || portal.api || DEFAULT_API).replace(/\/+$/, '');
   return {
-    base: './', // relative assets: works on GitHub Pages subpaths AND root domains
     plugins: [react(), portalHtml(api)],
     server: {
       host: '0.0.0.0',
