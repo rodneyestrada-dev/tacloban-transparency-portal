@@ -14,7 +14,7 @@ export default defineConfig({
   name: 'Tacloban City',
   shortName: 'Tacloban',
   operator: { name: 'Rodney Estrada', url: 'https://github.com/rodneyestrada-dev' },
-  siteUrl: 'https://rodneyestrada-dev.github.io/tacloban-transparency-portal/',
+  siteUrl: 'https://tacloban-transparency-portal.vercel.app',
   scope: {
     offices: ['Tacloban City District Engineering Office'],
     places: [{ label: 'Tacloban', region: 'VIII' }],
