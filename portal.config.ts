@@ -1,32 +1,24 @@
 /**
- * This portal's configuration: the only file a fork needs to edit.
- * What each field means: src/config.ts. Generate one with `npm run setup`;
- * check it against the live API with `npm run check`.
- *
- * This default is a worked example: the Province of Bohol. Its three DPWH
- * district engineering offices bring in every DPWH line listed under them;
- * the place name brings in lines from all four programs whose title names
- * Bohol (Central Office projects, farm-to-market roads, health facilities,
- * irrigation). More examples in examples/.
+ * Tacloban Transparency Portal — standalone budget portal for Tacloban City, Leyte.
+ * Scope: the Tacloban City District Engineering Office ledger (every DPWH line
+ * listed under it), plus every line in the four programs whose title names
+ * Tacloban in Region VIII (Central Office projects, farm-to-market roads,
+ * health facilities, irrigation). The word "Tacloban" names no other place,
+ * so the place query needs no narrower term. See examples/city.config.ts.
  */
 import { defineConfig } from './src/config';
 
 export default defineConfig({
-  id: 'bohol-province',
-  kind: 'province',
-  name: 'Province of Bohol',
-  shortName: 'Bohol',
-  operator: { name: 'BetterGov.ph', url: 'https://bettergov.ph' },
-  // Where this example is deployed. Change it (or remove it) in your fork.
-  siteUrl: 'https://transparency-portal.bettergov.workers.dev',
+  id: 'tacloban-city',
+  kind: 'city',
+  name: 'Tacloban City',
+  shortName: 'Tacloban',
+  operator: { name: 'Rodney Estrada', url: 'https://github.com/rodneyestrada-dev' },
+  siteUrl: 'https://tacloban-transparency-portal.vercel.app',
   scope: {
-    offices: [
-      'Bohol 1st District Engineering Office',
-      'Bohol 2nd District Engineering Office',
-      'Bohol 3rd District Engineering Office',
-    ],
-    places: [{ label: 'Bohol', region: 'VII' }],
-    districts: ['leg:bohol:1st', 'leg:bohol:2nd', 'leg:bohol:3rd'],
+    offices: ['Tacloban City District Engineering Office'],
+    places: [{ label: 'Tacloban', region: 'VIII' }],
+    districts: ['leg:leyte:1st'],
     exclude: [],
   },
   reporting: { enabled: false },
